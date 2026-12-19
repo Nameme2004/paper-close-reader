@@ -1,0 +1,12 @@
+/work/
+/demo-*/
+.venv/
+__pycache__/
+*.pyc
+*.pdf
+**/guide.json
+**/index.json
+*.jpg
+*.png
+*.html
+!skills/paper-close-reader/assets/reader.html

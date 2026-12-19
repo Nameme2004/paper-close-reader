@@ -1,0 +1,4 @@
+interface:
+  display_name: "论文原文对照精读"
+  short_description: "按图解析论文，核对图注、原句与页码，生成离线交互学习网页"
+  default_prompt: "请用 $paper-close-reader 将这篇论文制作成逐图精读网页，标出待核实的证据。"
